@@ -135,7 +135,7 @@
             });
             var popupContent = '<table>\
                     <tr>\
-                        <th scope="row" style="padding-right: 10px;">Area Size </th>\
+                        <th scope="row" style="padding-right: 10px;">Area Size (Acres)</th>\
                         <td class="visible-with-data" id="Area Size ">' + (feature.properties['Area Size '] !== null ? autolinker.link(String(feature.properties['Area Size ']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
@@ -149,7 +149,6 @@
 			});
 			layer.bindPopup(content, { maxHeight: 400 });
         }
-
         var pattern_Boundary_2_0 = new L.StripePattern({
             weight: 0.3,
             spaceWeight: 2.0,
